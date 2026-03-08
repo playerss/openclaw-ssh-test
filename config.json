@@ -1,0 +1,50 @@
+{
+  "test_name": "Complete Git Upload Download Test",
+  "test_type": "SSH Authentication",
+  "authentication": {
+    "type": "SSH",
+    "key_type": "ED25519",
+    "private_key": "~/.ssh/id_ed25519_openclaw",
+    "public_key": "AAAAC3NzaC1lZDI1NTE5AAAAIFp3RPMhmIWnM3EKiOQ1xarh6mJbFnFBdytJTTjMzKEz 745861540@qq.com"
+  },
+  "created_at": "2026-03-08T18:05:20+08:00",
+  "created_by": "如意",
+  "version": "1.0.0",
+  "test_phases": {
+    "phase1_local": {
+      "status": "completed",
+      "description": "创建本地测试仓库"
+    },
+    "phase2_push": {
+      "status": "pending",
+      "description": "推送到 GitHub"
+    },
+    "phase3_clone": {
+      "status": "pending",
+      "description": "从 GitHub 克隆"
+    },
+    "phase4_verify": {
+      "status": "pending",
+      "description": "验证文件完整性"
+    }
+  },
+  "files": {
+    "README.md": {
+      "type": "text/markdown",
+      "purpose": "Repository description"
+    },
+    "config.json": {
+      "type": "application/json",
+      "purpose": "Test configuration"
+    },
+    "test_data.txt": {
+      "type": "text/plain",
+      "purpose": "Test data verification"
+    },
+    ".gitignore": {
+      "type": "text/plain",
+      "purpose": "Git ignore rules"
+    }
+  },
+  "status": "running"
+}

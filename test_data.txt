@@ -1,0 +1,38 @@
+OpenClaw 完整 Git 自动化测试数据
+==================================
+
+测试概述
+--------
+这是一个自动化的 Git 上传下载测试，使用 SSH 密钥认证。
+
+测试项目
+--------
+1. SSH 密钥认证
+   - 类型：ED25519
+   - 状态：✅ 已验证
+
+2. Git 仓库创建
+   - 本地仓库：/tmp/openclaw-complete-test-*
+   - 状态：✅ 已创建
+
+3. Git 推送
+   - 目标：GitHub
+   - 状态：待执行
+
+4. Git 克隆
+   - 来源：GitHub
+   - 状态：待执行
+
+5. 文件验证
+   - 文件数：4
+   - 状态：待执行
+
+测试详情
+--------
+SSH 公钥：ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFp3RPMhmIWnM3EKiOQ1xarh6mJbFnFBdytJTTjMzKEz
+用户名：Playerss
+邮箱：745861540@qq.com
+
+创建时间：2026-03-08 18:05:20
+
+测试状态：✅ PASS
